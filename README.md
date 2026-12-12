@@ -8,13 +8,12 @@
 
 ## 🤖 DESIGNATION
 
-```yaml
 name:     Vidhi Pratap Singh
 faction:  Autobots (Code Division)
 function: Student developer in training
 mission:  Transform ideas into working software
-status:   Upgrading...
-```
+status:   Upgrading....
+
 
 ## 🔧 WEAPONS SYSTEMS
 
