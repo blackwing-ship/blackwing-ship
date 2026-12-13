@@ -48,7 +48,7 @@ Git           [████░░░░░░]  calibrating
 
 </details>
 
-## 📊 BATTLE STATS
+## 📊 BATTLE STATE
 
 <div align="center">
 
