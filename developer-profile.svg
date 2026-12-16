@@ -2,27 +2,23 @@
 <defs>
   <filter id="glow">
     <feGaussianBlur stdDeviation="4" result="blur"/>
-    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
   </filter>
 </defs>
 
 <rect width="900" height="380" rx="18" fill="#050B08"/>
-<rect x="3" y="3" width="894" height="374" rx="16"
-      fill="none" stroke="#39FF88" stroke-width="2" opacity=".8"/>
+<rect x="3" y="3" width="894" height="374" rx="16" fill="none" stroke="#39FF88" stroke-width="2" opacity=".8"/>
 
 <!-- HEADER -->
-<text x="35" y="48" fill="#39FF88" font-size="23"
-      font-family="monospace" font-weight="bold" filter="url(#glow)">
-  01 // DEVELOPER PROFILE
-</text>
-<text x="35" y="75" fill="#8AFFB8" font-size="13"
-      font-family="monospace">BLACKWING-SHIP // SYSTEM ONLINE</text>
+<text x="35" y="48" fill="#39FF88" font-size="23" font-family="monospace" font-weight="bold" filter="url(#glow)">01 // DEVELOPER PROFILE</text>
+<text x="35" y="75" fill="#8AFFB8" font-size="13" font-family="monospace">BLACKWING-SHIP // SYSTEM ONLINE</text>
 
 <!-- LEFT PANEL -->
-<rect x="25" y="100" width="415" height="245" rx="12"
-      fill="#0A1811" stroke="#20C978" stroke-width="1.5"/>
-<text x="48" y="137" fill="#39FF88" font-size="19"
-      font-family="monospace" font-weight="bold">ABOUT THE DEVELOPER</text>
+<rect x="25" y="100" width="415" height="245" rx="12" fill="#0A1811" stroke="#20C978" stroke-width="1.5"/>
+<text x="48" y="137" fill="#39FF88" font-size="19" font-family="monospace" font-weight="bold">ABOUT THE DEVELOPER</text>
 
 <text x="48" y="177" fill="#B6FFD1" font-size="16" font-family="monospace">NAME      : ANGEL</text>
 <text x="48" y="207" fill="#B6FFD1" font-size="16" font-family="monospace">OS        : UBUNTU (LEARNING)</text>
@@ -31,15 +27,13 @@
 <text x="48" y="315" fill="#39FF88" font-size="15" font-family="monospace">STATUS : LEVELING UP DAILY</text>
 
 <!-- RIGHT PANEL -->
-<rect x="460" y="100" width="415" height="245" rx="12"
-      fill="#0A1811" stroke="#20C978" stroke-width="1.5"/>
-<text x="485" y="137" fill="#39FF88" font-size="19"
-      font-family="monospace" font-weight="bold">CURRENT OBJECTIVES</text>
+<rect x="460" y="100" width="415" height="245" rx="12" fill="#0A1811" stroke="#20C978" stroke-width="1.5"/>
+<text x="485" y="137" fill="#39FF88" font-size="19" font-family="monospace" font-weight="bold">CURRENT OBJECTIVES</text>
 
 <text x="490" y="181" fill="#B6FFD1" font-size="16" font-family="monospace">[+] MASTER JAVA FUNDAMENTALS</text>
 <text x="490" y="217" fill="#B6FFD1" font-size="16" font-family="monospace">[+] EXPLORE JAVASCRIPT</text>
 <text x="490" y="253" fill="#B6FFD1" font-size="16" font-family="monospace">[+] LEARN GO PROGRAMMING</text>
-<text x="490" y="289" fill="#B6FFD1" font-size="16" font-family="monospace">[+] EXPLORE LINUX & OPEN SOURCE</text>
+<text x="490" y="289" fill="#B6FFD1" font-size="16" font-family="monospace">[+] EXPLORE LINUX &amp; OPEN SOURCE</text>
 
 <circle cx="840" cy="48" r="8" fill="#39FF88" filter="url(#glow)"/>
 </svg>
