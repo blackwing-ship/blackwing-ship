@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="270" rx="16" fill="#121212"/>
+<text x="30" y="48" fill="#FFFFFF" font-size="24" font-weight="bold">Top tech this season</text>
+
+<g fill="#282828" stroke="#1DB954" stroke-width="2">
+  <circle cx="90" cy="135" r="55"/>
+  <circle cx="234" cy="135" r="55"/>
+  <circle cx="378" cy="135" r="55"/>
+  <circle cx="522" cy="135" r="55"/>
+  <circle cx="666" cy="135" r="55"/>
+  <circle cx="810" cy="135" r="55"/>
+</g>
+
+<g text-anchor="middle" fill="#1DB954" font-size="32" font-weight="bold">
+  <text x="90" y="146">Jv</text>
+  <text x="234" y="146">JS</text>
+  <text x="378" y="146">Go</text>
+  <text x="522" y="146">$_</text>
+  <text x="666" y="146">Ub</text>
+  <text x="810" y="146">Git</text>
+</g>
+
+<g text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="bold">
+  <text x="90" y="222">Java</text>
+  <text x="234" y="222">JavaScript</text>
+  <text x="378" y="222">Go</text>
+  <text x="522" y="222">Bash</text>
+  <text x="666" y="222">Ubuntu</text>
+  <text x="810" y="222">Git</text>
+</g>
+
+<g text-anchor="middle" fill="#B3B3B3" font-size="13">
+  <text x="90" y="245">Practising</text>
+  <text x="234" y="245">Practising</text>
+  <text x="378" y="245">Learning</text>
+  <text x="522" y="245">Shell</text>
+  <text x="666" y="245">Learning</text>
+  <text x="810" y="245">Version control</text>
+</g>
+</svg>
