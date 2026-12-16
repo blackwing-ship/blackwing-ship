@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="650" viewBox="0 0 900 650">
+
 <defs>
   <filter id="glow">
-    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feGaussianBlur stdDeviation="3" result="blur"/>
     <feMerge>
       <feMergeNode in="blur"/>
       <feMergeNode in="SourceGraphic"/>
@@ -9,31 +11,94 @@
   </filter>
 </defs>
 
-<rect width="900" height="380" rx="18" fill="#050B08"/>
-<rect x="3" y="3" width="894" height="374" rx="16" fill="none" stroke="#39FF88" stroke-width="2" opacity=".8"/>
+<!-- BACKGROUND -->
+<rect width="900" height="650" rx="20" fill="#050B08"/>
+
+<rect x="5" y="5" width="890" height="640" rx="17"
+      fill="none" stroke="#39FF88" stroke-width="2"/>
 
 <!-- HEADER -->
-<text x="35" y="48" fill="#39FF88" font-size="23" font-family="monospace" font-weight="bold" filter="url(#glow)">01 // DEVELOPER PROFILE</text>
-<text x="35" y="75" fill="#8AFFB8" font-size="13" font-family="monospace">BLACKWING-SHIP // SYSTEM ONLINE</text>
+<text x="40" y="55" fill="#39FF88"
+      font-size="26" font-family="monospace"
+      font-weight="bold" filter="url(#glow)">
+  BLACKWING-SHIP
+</text>
 
-<!-- LEFT PANEL -->
-<rect x="25" y="100" width="415" height="245" rx="12" fill="#0A1811" stroke="#20C978" stroke-width="1.5"/>
-<text x="48" y="137" fill="#39FF88" font-size="19" font-family="monospace" font-weight="bold">ABOUT THE DEVELOPER</text>
+<text x="40" y="85" fill="#8AFFB8"
+      font-size="15" font-family="monospace">
+  CYBERTRON DEVELOPER // SYSTEM ONLINE
+</text>
 
-<text x="48" y="177" fill="#B6FFD1" font-size="16" font-family="monospace">NAME      : ANGEL</text>
-<text x="48" y="207" fill="#B6FFD1" font-size="16" font-family="monospace">OS        : UBUNTU (LEARNING)</text>
-<text x="48" y="237" fill="#B6FFD1" font-size="16" font-family="monospace">SHELL     : BASH</text>
-<text x="48" y="267" fill="#B6FFD1" font-size="16" font-family="monospace">LANGUAGES : JAVA, JS, GO</text>
-<text x="48" y="315" fill="#39FF88" font-size="15" font-family="monospace">STATUS : LEVELING UP DAILY</text>
+<circle cx="850" cy="48" r="9"
+        fill="#39FF88" filter="url(#glow)"/>
 
-<!-- RIGHT PANEL -->
-<rect x="460" y="100" width="415" height="245" rx="12" fill="#0A1811" stroke="#20C978" stroke-width="1.5"/>
-<text x="485" y="137" fill="#39FF88" font-size="19" font-family="monospace" font-weight="bold">CURRENT OBJECTIVES</text>
+<line x1="35" y1="110" x2="865" y2="110"
+      stroke="#20C978" opacity="0.7"/>
 
-<text x="490" y="181" fill="#B6FFD1" font-size="16" font-family="monospace">[+] MASTER JAVA FUNDAMENTALS</text>
-<text x="490" y="217" fill="#B6FFD1" font-size="16" font-family="monospace">[+] EXPLORE JAVASCRIPT</text>
-<text x="490" y="253" fill="#B6FFD1" font-size="16" font-family="monospace">[+] LEARN GO PROGRAMMING</text>
-<text x="490" y="289" fill="#B6FFD1" font-size="16" font-family="monospace">[+] EXPLORE LINUX &amp; OPEN SOURCE</text>
+<!-- SINGLE MAIN PANEL -->
+<rect x="30" y="130" width="840" height="475" rx="15"
+      fill="#0A1811" stroke="#20C978" stroke-width="2"/>
 
-<circle cx="840" cy="48" r="8" fill="#39FF88" filter="url(#glow)"/>
+<!-- ABOUT -->
+<text x="60" y="175" fill="#39FF88"
+      font-size="21" font-family="monospace"
+      font-weight="bold">
+  01 // ABOUT THE DEVELOPER
+</text>
+
+<text x="65" y="220" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  NAME       : ANGEL
+</text>
+
+<text x="65" y="255" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  OS         : UBUNTU (LEARNING)
+</text>
+
+<text x="65" y="290" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  SHELL      : BASH
+</text>
+
+<text x="65" y="325" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  LANGUAGES  : JAVA, JAVASCRIPT, GO
+</text>
+
+<text x="65" y="360" fill="#39FF88"
+      font-size="17" font-family="monospace">
+  STATUS     : LEVELING UP DAILY
+</text>
+
+<line x1="60" y1="390" x2="840" y2="390"
+      stroke="#20C978" opacity="0.6"/>
+
+<!-- OBJECTIVES -->
+<text x="60" y="435" fill="#39FF88"
+      font-size="21" font-family="monospace"
+      font-weight="bold">
+  02 // CURRENT OBJECTIVES
+</text>
+
+<text x="70" y="480" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  [+] MASTER JAVA FUNDAMENTALS
+</text>
+
+<text x="70" y="515" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  [+] EXPLORE JAVASCRIPT
+</text>
+
+<text x="70" y="550" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  [+] LEARN GO PROGRAMMING
+</text>
+
+<text x="70" y="585" fill="#B6FFD1"
+      font-size="17" font-family="monospace">
+  [+] EXPLORE LINUX &amp; OPEN SOURCE
+</text>
+
 </svg>
