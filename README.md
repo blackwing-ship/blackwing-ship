@@ -16,5 +16,5 @@
   <img src="./now-playing.svg" alt="Now playing: Diamonds by Rihanna" width="100%">
 </p>
 <p align="center">
-  <a href="https://genius.com/Rihanna-diamonds-lyrics">Read the lyrics on Genius</a>
+  <a href="https://genius.com/Rihanna-diamonds-lyrics"></a>
 </p>
