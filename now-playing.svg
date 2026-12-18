@@ -1,5 +1,27 @@
-<br>
-
-<p align="center">
-  <img src="./now-playing.svg" alt="Now playing: Diamonds by Rihanna" width="100%">
-</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="300" rx="16" fill="#121212"/>
+<rect x="20" y="20" width="860" height="260" rx="12" fill="#181818"/>
+<rect x="45" y="45" width="130" height="130" rx="8" fill="#1DB954"/>
+<path d="M110 75L140 105L110 145L80 105Z" fill="#121212"/>
+<text x="195" y="70" fill="#1DB954" font-size="13" font-weight="bold">NOW PLAYING</text>
+<text x="195" y="108" fill="#FFFFFF" font-size="32" font-weight="bold">Diamonds</text>
+<text x="195" y="136" fill="#B3B3B3" font-size="17">Rihanna</text>
+<rect x="45" y="205" width="380" height="5" rx="2.5" fill="#4D4D4D"/>
+<rect x="45" y="205" width="150" height="5" rx="2.5" fill="#1DB954"/>
+<circle cx="195" cy="207.5" r="7" fill="#FFFFFF"/>
+<text x="45" y="235" fill="#B3B3B3" font-size="12">1:25</text>
+<text x="400" y="235" fill="#B3B3B3" font-size="12">3:45</text>
+<line x1="470" y1="45" x2="470" y2="255" stroke="#333333"/>
+<text x="500" y="70" fill="#1DB954" font-size="13" font-weight="bold">MY LINES</text>
+<g fill="#FFFFFF" font-size="19">
+  <text x="500" y="112">Bugs and pressure, late at night,</text>
+  <text x="500" y="146">Still I keep my code in sight.</text>
+  <text x="500" y="180">Every error teaches me,</text>
+  <text x="500" y="214">Polish it, and let it be free.</text>
+</g>
+<g fill="#1DB954">
+  <rect x="800" y="225" width="6" height="22"><animate attributeName="height" values="22;8;22" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="225;239;225" dur="0.9s" repeatCount="indefinite"/></rect>
+  <rect x="812" y="215" width="6" height="32"><animate attributeName="height" values="32;12;32" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="215;235;215" dur="1.1s" repeatCount="indefinite"/></rect>
+  <rect x="824" y="228" width="6" height="19"><animate attributeName="height" values="19;7;19" dur="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="228;240;228" dur="0.8s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
