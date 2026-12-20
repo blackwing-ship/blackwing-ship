@@ -1,7 +1,4 @@
 <p align="center">
-  <img src="./header.svg" alt="Blackwing-Ship" width="100%">
-</p>
- <p align="center">
   <img src="./developer-profile.svg"
        alt="Neon Green Developer Profile"
        width="100%">
