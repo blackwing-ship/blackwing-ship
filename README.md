@@ -1,4 +1,4 @@
- <img src="./developer-profile.svg?v=2"
+ <img src="./developer-profile.svg?v=3"
        alt="Neon Green Developer Profile"
        width="100%">
 </p>
