@@ -12,7 +12,7 @@
 </p> 
 <br>
 <p align="center">
-  <img src="./now-playing.svg" alt="Now playing: Diamonds by Rihanna" width="100%">
+  <img src="./now-playing.svg?v=2" alt="Now playing: Diamonds by Rihanna" width="100%">
 </p>
 <p align="center">
   <a href="https://genius.com/Rihanna-diamonds-lyrics"></a>
