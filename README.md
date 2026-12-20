@@ -1,3 +1,4 @@
+<img src="./tech-stack.svg?v=2" alt="Tech stack" width="100%">
 <p align="center">
   <img src="./developer-profile.svg"
        alt="Neon Green Developer Profile"
