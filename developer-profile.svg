@@ -2,6 +2,34 @@
 <rect x="0" y="0" width="900" height="650" rx="16" fill="#A855F7" fill-opacity="0.10" stroke="#C084FC" stroke-opacity="0.55" stroke-width="2"/>
 <linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A855F7" stop-opacity="0.45"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
 <rect x="0" y="0" width="900" height="210" rx="16" fill="url(#h)"/>
+<defs>
+  <radialGradient id="pl" cx="0.35" cy="0.3" r="0.8">
+    <stop offset="0" stop-color="#F9A8D4" stop-opacity="0.60"/>
+    <stop offset="0.55" stop-color="#C084FC" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#7C3AED" stop-opacity="0.12"/>
+  </radialGradient>
+</defs>
+<g>
+  <circle cx="740" cy="105" r="95" fill="#C084FC" fill-opacity="0.06"/>
+  <g transform="translate(740 105) rotate(-20)">
+    <ellipse rx="125" ry="38" fill="none" stroke="#F0ABFC" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <path d="M-112 0A112 30 0 0 0 112 0" fill="none" stroke="#F9A8D4" stroke-opacity="0.35" stroke-width="5"/>
+  </g>
+  <circle cx="740" cy="105" r="52" fill="url(#pl)"/>
+  <g transform="translate(740 105) rotate(-20)">
+    <path d="M-112 0A112 30 0 0 1 112 0" fill="none" stroke="#F9A8D4" stroke-opacity="0.45" stroke-width="5"/>
+    <circle r="7" fill="#F5D0FE" fill-opacity="0.75">
+      <animateMotion dur="10s" repeatCount="indefinite" path="M125,0A125,38 0 1,1 -125,0A125,38 0 1,1 125,0"/>
+    </circle>
+  </g>
+  <g fill="#F5D0FE">
+    <circle cx="610" cy="40" r="1.8"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="48" r="2.2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="175" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="835" cy="180" r="1.8"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="110" r="1.4"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
 <rect x="30" y="30" width="150" height="150" rx="8" fill="#A855F7" fill-opacity="0.20"/>
 <text x="105" y="128" fill="#C084FC" font-size="80" font-weight="bold" text-anchor="middle">A</text>
 <text x="205" y="75" fill="#FFFFFF" font-size="14">Developer playlist</text>
