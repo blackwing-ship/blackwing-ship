@@ -18,7 +18,10 @@
   <a href="https://genius.com/Rihanna-diamonds-lyrics"></a>
 </p>
 <br>
+<br>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=blackwing-ship&bg_color=1a0b2e&color=e9d5ff&line=c084fc&point=f0abfc&area=true&area_color=a855f7&hide_border=true&radius=16&custom_title=My%20Activity%20Last%2031%20Days" alt="Activity graph" width="100%">
+  <a href="https://github.com/blackwing-ship">
+    <img src="https://ghchart.rshah.org/a855f7/blackwing-ship" alt="Angel's contribution chart" width="100%">
+  </a>
 </p>
