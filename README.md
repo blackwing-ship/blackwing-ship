@@ -1,6 +1,5 @@
- <img src="./developer-profile.svg?v=4"
-       alt="Neon Green Developer Profile"
-       width="100%">
+<p align="center">
+  <img src="./developer-profile.svg?v=4" alt="Neon Green Developer Profile" width="100%">
 </p>
 <br>
 <p align="center">
@@ -9,13 +8,12 @@
 <br>
 <p align="center">
   <img src="./projects.svg" alt="Projects: JalDrishti AI" width="100%">
-</p> 
+</p>
 <br>
 <p align="center">
-  <img src="./now-playing.svg?v=3" alt="Now playing: Diamonds by Rihanna" width="100%">
-</p>
-<p align="center">
-  <a href="https://genius.com/Rihanna-diamonds-lyrics"></a>
+  <a href="https://genius.com/Rihanna-diamonds-lyrics">
+    <img src="./now-playing.svg?v=3" alt="Now playing: Diamonds by Rihanna" width="100%">
+  </a>
 </p>
 <br>
 <br>
@@ -24,6 +22,6 @@
 </p>
 <p align="center">
   <a href="https://github.com/blackwing-ship">
-    <img src="https://ghchart.rshah.org/a855f7/blackwing-ship" alt="Angel's contribution chart" width="100%">
+    <img src="https://ghchart.rshah.org/1db954/blackwing-ship" alt="Angel's contribution chart" width="100%">
   </a>
 </p>
