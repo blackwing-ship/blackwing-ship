@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Arial, sans-serif" text-anchor="middle">
 <rect width="900" height="300" rx="16" fill="#1A0B2E"/>
-<text x="450" y="38" fill="#FFFFFF" font-size="18" font-weight="bold">Last 30 days: 71 contributions</text>
+<text x="450" y="38" fill="#FFFFFF" font-size="18" font-weight="bold">Last 30 days: 72 contributions</text>
 <rect x="25" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="63" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
 <text x="63" y="114" fill="#E9D5FF" font-size="12">30 Nov</text>
@@ -88,7 +88,7 @@
 <rect x="713" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
 <text x="751" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">8</text>
 <text x="751" y="270" fill="#E9D5FF" font-size="12">28 Dec</text>
-<rect x="799" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
-<text x="837" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
+<rect x="799" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
+<text x="837" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
 <text x="837" y="270" fill="#E9D5FF" font-size="12">29 Dec</text>
 </svg>
