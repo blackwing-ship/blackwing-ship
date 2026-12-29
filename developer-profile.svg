@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" font-family="Helvetica, Arial, sans-serif">
-<rect x="0" y="0" width="900" height="650" rx="16" fill="#A855F7" fill-opacity="0.10" stroke="#C084FC" stroke-opacity="0.55" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="750" viewBox="0 0 900 750" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="750" rx="16" fill="#1A0B2E"/>
+<rect x="0" y="0" width="900" height="750" rx="16" fill="#A855F7" fill-opacity="0.10" stroke="#C084FC" stroke-opacity="0.55" stroke-width="2"/>
 <linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A855F7" stop-opacity="0.45"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
 <rect x="0" y="0" width="900" height="210" rx="16" fill="url(#h)"/>
 <defs>
@@ -50,7 +51,29 @@
 <text x="80" y="444" fill="#FFFFFF" font-size="17">Learn Go programming</text>
 <text x="40" y="496" fill="#C9B8E8" font-size="16">4</text>
 <text x="80" y="496" fill="#FFFFFF" font-size="17">Explore Linux &amp; open source</text>
-<rect x="20" y="540" width="860" height="90" rx="8" fill="#A855F7" fill-opacity="0.12"/>
+<rect x="20" y="540" width="860" height="190" rx="8" fill="#4A2070"/>
+<defs><pattern id="win" width="16" height="18" patternUnits="userSpaceOnUse">
+  <path d="M2 3h4v6h-4z" fill="#FFD58A"/><path d="M10 3h4v6h-4zM2 12h4v4h-4z" fill="#0E0A22"/><path d="M10 12h4v4h-4z" fill="#BFE6FF" opacity="0.6"/>
+</pattern></defs>
+<path d="M64 595l9 6V730h-9z" fill="#0F0922"/><path d="M30 595h34V730H30z" fill="#33245C"/><path d="M33 600h28V726H33z" fill="url(#win)"/>
+<path d="M36 595v-14h22v14z" fill="#33245C"/><path d="M47 581v-24" stroke="#C9B8F0" stroke-width="2"/><circle cx="47" cy="557" r="2.5" fill="#FF4D6D"/>
+<path d="M139 668l9 6V730h-9z" fill="#0F0922"/><path d="M75 668h64V730H75z" fill="#2A2A5C"/><path d="M78 673h58V726H78z" fill="url(#win)"/>
+<path d="M188 642l9 6V730h-9z" fill="#0F0922"/><path d="M152 642h36V730H152z" fill="#33245C"/><path d="M155 647h30V726H155z" fill="url(#win)"/>
+<path d="M229 602l9 6V730h-9z" fill="#0F0922"/><path d="M201 602h28V730H201z" fill="#2A2A5C"/><path d="M204 607h22V726H204z" fill="url(#win)"/>
+<path d="M312 656l9 6V730h-9z" fill="#0F0922"/><path d="M242 656h70V730H242z" fill="#33245C"/><path d="M245 661h64V726H245z" fill="url(#win)"/>
+<path d="M365 605l9 6V730h-9z" fill="#0F0922"/><path d="M325 605h40V730H325z" fill="#2A2A5C"/><path d="M328 610h34V726H328z" fill="url(#win)"/>
+<path d="M404 585l9 6V730h-9z" fill="#0F0922"/><path d="M378 585h26V730H378z" fill="#33245C"/><path d="M381 590h20V726H381z" fill="url(#win)"/>
+<path d="M384 585v-14h14v14z" fill="#33245C"/><path d="M391 571v-24" stroke="#C9B8F0" stroke-width="2"/><circle cx="391" cy="547" r="2.5" fill="#FF4D6D"/>
+<path d="M475 672l9 6V730h-9z" fill="#0F0922"/><path d="M417 672h58V730H417z" fill="#2A2A5C"/><path d="M420 677h52V726H420z" fill="url(#win)"/>
+<path d="M528 615l9 6V730h-9z" fill="#0F0922"/><path d="M490 615h38V730H490z" fill="#33245C"/><path d="M493 620h32V726H493z" fill="url(#win)"/>
+<path d="M573 580l9 6V730h-9z" fill="#0F0922"/><path d="M541 580h32V730H541z" fill="#2A2A5C"/><path d="M544 585h26V726H544z" fill="url(#win)"/>
+<path d="M547 580v-14h20v14z" fill="#33245C"/><path d="M557 566v-24" stroke="#C9B8F0" stroke-width="2"/><circle cx="557" cy="542" r="2.5" fill="#FF4D6D"/>
+<path d="M652 660l9 6V730h-9z" fill="#0F0922"/><path d="M586 660h66V730H586z" fill="#33245C"/><path d="M589 665h60V726H589z" fill="url(#win)"/>
+<path d="M701 630l9 6V730h-9z" fill="#0F0922"/><path d="M667 630h34V730H667z" fill="#2A2A5C"/><path d="M670 635h28V726H670z" fill="url(#win)"/>
+<path d="M744 592l9 6V730h-9z" fill="#0F0922"/><path d="M714 592h30V730H714z" fill="#33245C"/><path d="M717 597h24V726H717z" fill="url(#win)"/>
+<path d="M720 592v-14h18v14z" fill="#33245C"/><path d="M729 578v-24" stroke="#C9B8F0" stroke-width="2"/><circle cx="729" cy="554" r="2.5" fill="#FF4D6D"/>
+<path d="M805 648l9 6V730h-9z" fill="#0F0922"/><path d="M757 648h48V730H757z" fill="#2A2A5C"/><path d="M760 653h42V726H760z" fill="url(#win)"/>
+<path d="M860 618l9 6V730h-9z" fill="#0F0922"/><path d="M820 618h40V730H820z" fill="#33245C"/><path d="M823 623h34V726H823z" fill="url(#win)"/>
 <rect x="35" y="555" width="60" height="60" rx="4" fill="#A855F7" fill-opacity="0.20"/>
 <text x="65" y="595" fill="#C084FC" font-size="30" text-anchor="middle">♫</text>
 <text x="110" y="580" fill="#FFFFFF" font-size="16" font-weight="bold">Now learning: Java</text>
