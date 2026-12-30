@@ -3,92 +3,92 @@
 <text x="450" y="38" fill="#FFFFFF" font-size="18" font-weight="bold">Last 30 days: 72 contributions</text>
 <rect x="25" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="63" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="63" y="114" fill="#E9D5FF" font-size="12">30 Nov</text>
+<text x="63" y="114" fill="#E9D5FF" font-size="12">01 Dec</text>
 <rect x="111" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="149" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="149" y="114" fill="#E9D5FF" font-size="12">01 Dec</text>
+<text x="149" y="114" fill="#E9D5FF" font-size="12">02 Dec</text>
 <rect x="197" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="235" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="235" y="114" fill="#E9D5FF" font-size="12">02 Dec</text>
+<text x="235" y="114" fill="#E9D5FF" font-size="12">03 Dec</text>
 <rect x="283" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="321" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="321" y="114" fill="#E9D5FF" font-size="12">03 Dec</text>
+<text x="321" y="114" fill="#E9D5FF" font-size="12">04 Dec</text>
 <rect x="369" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="407" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="407" y="114" fill="#E9D5FF" font-size="12">04 Dec</text>
+<text x="407" y="114" fill="#E9D5FF" font-size="12">05 Dec</text>
 <rect x="455" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="493" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="493" y="114" fill="#E9D5FF" font-size="12">05 Dec</text>
+<text x="493" y="114" fill="#E9D5FF" font-size="12">06 Dec</text>
 <rect x="541" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="579" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="579" y="114" fill="#E9D5FF" font-size="12">06 Dec</text>
-<rect x="627" y="58" width="76" height="68" rx="8" fill="#2E1A47"/>
-<text x="665" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="665" y="114" fill="#E9D5FF" font-size="12">07 Dec</text>
+<text x="579" y="114" fill="#E9D5FF" font-size="12">07 Dec</text>
+<rect x="627" y="58" width="76" height="68" rx="8" fill="#A855F7"/>
+<text x="665" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
+<text x="665" y="114" fill="#E9D5FF" font-size="12">08 Dec</text>
 <rect x="713" y="58" width="76" height="68" rx="8" fill="#A855F7"/>
 <text x="751" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
-<text x="751" y="114" fill="#E9D5FF" font-size="12">08 Dec</text>
+<text x="751" y="114" fill="#E9D5FF" font-size="12">09 Dec</text>
 <rect x="799" y="58" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="837" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
-<text x="837" y="114" fill="#E9D5FF" font-size="12">09 Dec</text>
-<rect x="25" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="63" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
-<text x="63" y="192" fill="#E9D5FF" font-size="12">10 Dec</text>
-<rect x="111" y="136" width="76" height="68" rx="8" fill="#2E1A47"/>
-<text x="149" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="149" y="192" fill="#E9D5FF" font-size="12">11 Dec</text>
+<text x="837" y="92" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
+<text x="837" y="114" fill="#E9D5FF" font-size="12">10 Dec</text>
+<rect x="25" y="136" width="76" height="68" rx="8" fill="#2E1A47"/>
+<text x="63" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
+<text x="63" y="192" fill="#E9D5FF" font-size="12">11 Dec</text>
+<rect x="111" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
+<text x="149" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
+<text x="149" y="192" fill="#E9D5FF" font-size="12">12 Dec</text>
 <rect x="197" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
 <text x="235" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
-<text x="235" y="192" fill="#E9D5FF" font-size="12">12 Dec</text>
+<text x="235" y="192" fill="#E9D5FF" font-size="12">13 Dec</text>
 <rect x="283" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="321" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
-<text x="321" y="192" fill="#E9D5FF" font-size="12">13 Dec</text>
-<rect x="369" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="407" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
-<text x="407" y="192" fill="#E9D5FF" font-size="12">14 Dec</text>
-<rect x="455" y="136" width="76" height="68" rx="8" fill="#2E1A47"/>
-<text x="493" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="493" y="192" fill="#E9D5FF" font-size="12">15 Dec</text>
+<text x="321" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
+<text x="321" y="192" fill="#E9D5FF" font-size="12">14 Dec</text>
+<rect x="369" y="136" width="76" height="68" rx="8" fill="#2E1A47"/>
+<text x="407" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
+<text x="407" y="192" fill="#E9D5FF" font-size="12">15 Dec</text>
+<rect x="455" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
+<text x="493" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">10</text>
+<text x="493" y="192" fill="#E9D5FF" font-size="12">16 Dec</text>
 <rect x="541" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="579" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">10</text>
-<text x="579" y="192" fill="#E9D5FF" font-size="12">16 Dec</text>
+<text x="579" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
+<text x="579" y="192" fill="#E9D5FF" font-size="12">17 Dec</text>
 <rect x="627" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="665" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">4</text>
-<text x="665" y="192" fill="#E9D5FF" font-size="12">17 Dec</text>
+<text x="665" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">5</text>
+<text x="665" y="192" fill="#E9D5FF" font-size="12">18 Dec</text>
 <rect x="713" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="751" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">5</text>
-<text x="751" y="192" fill="#E9D5FF" font-size="12">18 Dec</text>
+<text x="751" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
+<text x="751" y="192" fill="#E9D5FF" font-size="12">19 Dec</text>
 <rect x="799" y="136" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="837" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
-<text x="837" y="192" fill="#E9D5FF" font-size="12">19 Dec</text>
+<text x="837" y="170" fill="#FFFFFF" font-size="24" font-weight="bold">20</text>
+<text x="837" y="192" fill="#E9D5FF" font-size="12">20 Dec</text>
 <rect x="25" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="63" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">20</text>
-<text x="63" y="270" fill="#E9D5FF" font-size="12">20 Dec</text>
+<text x="63" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
+<text x="63" y="270" fill="#E9D5FF" font-size="12">21 Dec</text>
 <rect x="111" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="149" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
-<text x="149" y="270" fill="#E9D5FF" font-size="12">21 Dec</text>
-<rect x="197" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="235" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
-<text x="235" y="270" fill="#E9D5FF" font-size="12">22 Dec</text>
+<text x="149" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">2</text>
+<text x="149" y="270" fill="#E9D5FF" font-size="12">22 Dec</text>
+<rect x="197" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
+<text x="235" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
+<text x="235" y="270" fill="#E9D5FF" font-size="12">23 Dec</text>
 <rect x="283" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
 <text x="321" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="321" y="270" fill="#E9D5FF" font-size="12">23 Dec</text>
-<rect x="369" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
-<text x="407" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="407" y="270" fill="#E9D5FF" font-size="12">24 Dec</text>
-<rect x="455" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="493" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
-<text x="493" y="270" fill="#E9D5FF" font-size="12">25 Dec</text>
-<rect x="541" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
-<text x="579" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
-<text x="579" y="270" fill="#E9D5FF" font-size="12">26 Dec</text>
+<text x="321" y="270" fill="#E9D5FF" font-size="12">24 Dec</text>
+<rect x="369" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
+<text x="407" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
+<text x="407" y="270" fill="#E9D5FF" font-size="12">25 Dec</text>
+<rect x="455" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
+<text x="493" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
+<text x="493" y="270" fill="#E9D5FF" font-size="12">26 Dec</text>
+<rect x="541" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
+<text x="579" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
+<text x="579" y="270" fill="#E9D5FF" font-size="12">27 Dec</text>
 <rect x="627" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="665" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
-<text x="665" y="270" fill="#E9D5FF" font-size="12">27 Dec</text>
+<text x="665" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">8</text>
+<text x="665" y="270" fill="#E9D5FF" font-size="12">28 Dec</text>
 <rect x="713" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="751" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">8</text>
-<text x="751" y="270" fill="#E9D5FF" font-size="12">28 Dec</text>
-<rect x="799" y="214" width="76" height="68" rx="8" fill="#A855F7"/>
-<text x="837" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
-<text x="837" y="270" fill="#E9D5FF" font-size="12">29 Dec</text>
+<text x="751" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">1</text>
+<text x="751" y="270" fill="#E9D5FF" font-size="12">29 Dec</text>
+<rect x="799" y="214" width="76" height="68" rx="8" fill="#2E1A47"/>
+<text x="837" y="248" fill="#FFFFFF" font-size="24" font-weight="bold">0</text>
+<text x="837" y="270" fill="#E9D5FF" font-size="12">30 Dec</text>
 </svg>
